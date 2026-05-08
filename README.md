@@ -97,9 +97,7 @@ Through this project, I improved my understanding of:
 ---
 
 ## 👨‍💻 Author
-
-Developed by **ISURU ANUPAMA**  
-GitHub: https://github.com/ANu-771
+Developed by [ISURU ANUPAMA](https://github.com/ANu-771)
 
 ---
 
